@@ -1,6 +1,6 @@
 import React from "react";
 import Header from "../components/Header";
-import Categories from "../components/category/categories";
+import Categories from "../components/category/Categories";
 import ProductList from "../components/product/Productlist";
 import Footer from "../components/Footer";
 import "../index.css";
