@@ -1,0 +1,298 @@
+/* about us */
+.about-page {
+  background-color: #f8faf7;
+  min-height: 70vh;
+  color: #26352a;
+}
+
+.about-hero {
+  background-color: #e8f3e8;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.about-hero h1 {
+  color: #287b3d;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.about-hero p {
+  font-size: 16px;
+  color: #526052;
+  margin: 0;
+}
+
+.about-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 25px 55px;
+  line-height: 1.8;
+}
+
+.about-content h2 {
+  color: #287b3d;
+  font-size: 22px;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.about-content p,
+.about-content li {
+  font-size: 15px;
+  color: #555f56;
+}
+
+.about-content ul {
+  padding-left: 22px;
+}
+
+.about-content li {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+  .about-hero h1 {
+    font-size: 28px;
+  }
+
+  .about-content {
+    padding: 25px 18px 40px;
+  }
+}
+
+/* our store */
+
+.our-store-page {
+  min-height: 70vh;
+  background: #f8faf7;
+  color: #26352a;
+}
+
+.store-hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: #e8f3e8;
+}
+
+.store-hero h1 {
+  color: #287b3d;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.store-hero p {
+  color: #526052;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.store-content {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 24px 55px;
+}
+
+.store-intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.store-intro h2,
+.store-note h2 {
+  color: #287b3d;
+  font-size: 24px;
+}
+
+.store-intro p,
+.store-note p {
+  color: #626b62;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.store-category-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.store-category {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 16px;
+  background: white;
+  border: 1px solid #e4ebe3;
+  border-radius: 10px;
+  transition: 0.2s ease;
+}
+
+.store-category:hover {
+  border-color: #287b3d;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px #173c1710;
+}
+
+.category-number {
+  color: #287b3d;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.store-category h3 {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.category-arrow {
+  color: #287b3d;
+  font-size: 20px;
+}
+
+.store-note {
+  margin-top: 35px;
+  padding: 25px;
+  background: #e8f3e8;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .store-category-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .store-category-list {
+    grid-template-columns: 1fr;
+  }
+
+  .store-hero h1 {
+    font-size: 28px;
+  }
+
+  .store-content {
+    padding: 30px 16px;
+  }
+}
+
+/* common issues */
+
+.common-issues-page {
+  min-height: 70vh;
+  background: #f8faf7;
+  color: #26352a;
+}
+
+.issues-hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: #e8f3e8;
+}
+
+.issues-hero h1 {
+  color: #287b3d;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.issues-hero p {
+  color: #526052;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.issues-content {
+  max-width: 850px;
+  margin: auto;
+  padding: 40px 24px 55px;
+}
+
+.issues-content h2 {
+  text-align: center;
+  color: #287b3d;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.issues-subtitle {
+  text-align: center;
+  color: #697169;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.issues-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.issue-item {
+  background: white;
+  border: 1px solid #e1e9df;
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.issue-item summary {
+  padding: 18px 20px;
+  cursor: pointer;
+  color: #26352a;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.issue-item summary::marker {
+  color: #287b3d;
+}
+
+.issue-item[open] summary {
+  color: #287b3d;
+}
+
+.issue-item p {
+  padding: 0 20px 18px;
+  margin: 0;
+  color: #626b62;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.issues-help {
+  margin-top: 30px;
+  padding: 24px;
+  background: #e8f3e8;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.issues-help h3 {
+  color: #287b3d;
+  margin: 0 0 10px;
+}
+
+.issues-help p {
+  color: #526052;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .issues-hero h1 {
+    font-size: 28px;
+  }
+
+  .issues-content {
+    padding: 30px 16px 40px;
+  }
+
+  .issue-item summary {
+    padding: 15px;
+  }
+}

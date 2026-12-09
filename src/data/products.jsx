@@ -1,0 +1,331 @@
+import rice from "../assets/products/rice.png";
+import oil from "../assets/products/oil.png";
+import milk from "../assets/products/milk.png";
+import dal from "../assets/products/dal.png";
+import eggs from "../assets/products/eggs.png";
+import apple from "../assets/products/apple.png";
+import mango from "../assets/products/mango.png";
+import orange from "../assets/products/orange.png";
+import greengrapes from "../assets/products/greengrapes.png";
+import blackgrapes from "../assets/products/blackgrapes.png";
+import banana from "../assets/products/banana.png";
+import svsRiceFlour from "../assets/products/svsRiceFlour.png";
+import svsWheatFlour from "../assets/products/svsWheatFlour.png";
+import darkfantacy from "../assets/products/darkfantacy.png";
+import marielight from "../assets/products/marielight.png";
+import svsGramFlour from "../assets/products/svsGramFlour.png";
+import mariegold from "../assets/products/mariegold.png";
+import milkbikis from "../assets/products/milkbikis.png";
+import jimjam from "../assets/products/jimjam.png";
+import bourbon from "../assets/products/bourbon.png";
+import fifty50MaskaChaska from "../assets/products/fifty50MaskaChaska.png";
+import fifty50SweetandSalt from "../assets/products/fifty50SweetandSalt.png";
+// import svsGramFlour from "../assets/products/svsGramFlour.png";
+// import svsGramFlour from "../assets/products/svsGramFlour.png";
+
+export const products = [
+  {
+    id: 1,
+    categoryId: 1,
+    name: "Apple",
+    image: apple,
+    price: 160,
+    unit: "1kg",
+    stock: 0,
+    deliveryTime: "20 minutes",
+    offer: 0,
+    addedDate: "2026-11-11",
+  },
+
+  {
+    id: 2,
+    categoryId: 2,
+    name: "India Gate Basmati Rice",
+    image: rice,
+    brand: "India Gate",
+    price: 98,
+    unit: "1kg",
+    stock: 100,
+    deliveryTime: "20 minutes",
+    offer: 0,
+    addedDate: "2026-11-11",
+  },
+
+  {
+    id: 3,
+    categoryId: 2,
+    name: "Sunflower Oil",
+    image: oil,
+    brand: "Fortune",
+    price: 110,
+    unit: "1L",
+    stock: 100,
+    deliveryTime: "20 minutes",
+    offer: 10,
+    addedDate: "2026-10-20",
+  },
+
+  {
+    id: 4,
+    categoryId: 2,
+    name: "Toor Dal",
+    image: dal,
+    price: 112,
+    unit: "1kg",
+    stock: 100,
+    deliveryTime: "20 minutes",
+    offer: 10,
+    addedDate: "2026-11-11",
+  },
+
+  {
+    id: 5,
+    categoryId: 3,
+    name: "Aavin Milk",
+    image: milk,
+    brand: "aavin",
+    price: 24, 
+    unit: "500ml",
+    stock: 100,
+    deliveryTime: "20 minutes",
+    offer: 10,
+    addedDate: "2026-10-20",
+  },
+
+  {
+    id: 6,
+    categoryId: 3,
+    name: "Eggs",
+    image: eggs,
+    price: 68,    
+    unit: "12 pcs",
+    stock: 100,
+    deliveryTime: "20 minutes",
+    offer: 10,
+    addedDate: "2026-10-20"
+  },
+ 
+  {
+    id: 7,
+    categoryId: 1,
+    name: "Banana",
+    image: banana,
+    price: 60,
+    unit: "1kg",
+    stock: 100,
+    deliveryTime: "20 minutes",
+    offer: 0,
+    addedDate: "2026-11-11",
+  },
+
+  {
+    id: 8,
+    categoryId: 1,
+    name: "Orange",
+    image: orange,
+    price: 90,
+    unit: "1kg",
+    stock: 100,
+    deliveryTime: "20 minutes",
+    offer: 10,
+    addedDate: "2026-09-25",
+  },
+
+  {
+    id: 9,
+    categoryId: 1,
+    name: "Mango",
+    image: mango,
+    price: 120,
+    unit: "1kg",
+    stock: 100,
+    deliveryTime: "20 minutes",
+    offer: 10,
+    addedDate: "2026-09-25",
+  },
+
+  {
+    id: 10,
+    categoryId: 1,
+    name: "Green Grapes",
+    image: greengrapes,
+    price: 100,
+    unit: "500g",
+    stock: 100,
+    deliveryTime: "20 minutes",
+    offer: 5,
+    addedDate: "2026-11-11",
+},
+
+{
+    id: 11,
+    categoryId: 1,
+    name: "Black Grapes",
+    image: blackgrapes,
+    price: 100,
+    unit: "500g",
+    stock: 100,
+    deliveryTime: "20 minutes",
+    offer: 5,
+    addedDate: "2026-09-20",
+},
+
+{
+  id: 12,
+  categoryId: 2,
+  name: "Wheat Flour",
+  image: svsWheatFlour,
+  brand: "svs",
+  price: 130,
+  unit: "1kg",
+  stock: 100,
+  deliveryTime: "20 minutes",
+  offer: 2,
+  addedDate: "2026-11-11",
+},
+{
+  id: 13,
+  categoryId: 2,
+  name: "Rice Flour",
+  image: svsRiceFlour,
+  brand: "svs",
+  price: 130,
+  unit: "1kg",
+  stock: 100,
+  deliveryTime: "20 minutes",
+  offer: 2,
+  addedDate: "2026-10-20",
+},
+{
+  id: 14,
+  categoryId: 2,
+  name: "Gram Flour",
+  image: svsGramFlour,
+  brand: "svs",
+  price: 130,
+  unit: "1kg",
+  stock: 100,
+  deliveryTime: "20 minutes",
+  offer: 2,
+  addedDate: "2026-11-11",
+},
+{
+  id: 15,
+  categoryId: 4,
+  name: "Dark Fantacy",
+  image: darkfantacy,
+  brand: "ITC",
+  price: 100,
+  unit: "1box",
+  stock: 100,
+  deliveryTime: "20 minutes",
+  offer: 2,
+  addedDate: "2026-10-20",
+},
+{
+  id: 16,
+  categoryId: 4,
+  name: "Marie Light",
+  image: marielight,
+  brand: "ITC",
+  price: 10,
+  unit: "1 pack",
+  stock: 100,
+  deliveryTime: "20 minutes",
+  offer: 1,
+  addedDate: "2026-11-11",
+},
+{
+  id: 17,
+  categoryId: 4,
+  name: "Marie Gold",
+  image: mariegold,
+  brand: "ITC",
+  price: 10,
+  unit: "1 pack",
+  stock: 100,
+  deliveryTime: "20 minutes",
+  offer: 1,
+  addedDate: "2026-10-20",
+},
+{
+  id: 18,
+  categoryId: 4,
+  name: "Milk bikis",
+  image: milkbikis,
+  brand: "Britania",
+  price: 10,
+  unit: "1 pack",
+  stock: 100,
+  deliveryTime: "20 minutes",
+  offer: 1,
+  addedDate: "2026-11-11",
+},
+{
+  id: 19,
+  categoryId: 4,
+  name: "Jim Jam",
+  image: jimjam,
+  brand: "Britania",
+  price: 10,
+  unit: "1 pack",
+  stock: 100,
+  deliveryTime: "20 minutes",
+  offer: 1,
+  addedDate: "2026-10-20",
+},
+{
+  id: 20,
+  categoryId: 4,
+  name: "Bourbon",
+  image: bourbon,
+  brand: "Britania",
+  price: 10,
+  unit: "1 pack",
+  stock: 100,
+  deliveryTime: "20 minutes",
+  offer: 1,
+  addedDate: "2026-11-11",
+},
+{
+  id: 21,
+  categoryId: 4,
+  name: "50-50 Maska Chaka",
+  image: fifty50MaskaChaska,
+  brand: "Britania",
+  price: 10,
+  unit: "1 pack",
+  stock: 100,
+  deliveryTime: "20 minutes",
+  offer: 1,
+  addedDate: "2026-10-20",
+},
+{
+  id: 22,
+  categoryId: 4,
+  name: "50-50 Sweet and Salt",
+  image: fifty50SweetandSalt,
+  brand: "Britania",
+  price: 10,
+  unit: "1 pack",
+  stock: 100,
+  deliveryTime: "20 minutes",
+  offer: 1,
+  addedDate: "2026-10-20",
+},
+/*
+{
+  fifty50MaskaChaska
+  id: ,
+  categoryId: ,
+  name: ,
+  image: ,
+  price: ,
+  unit: ,
+  stock: ,
+  deliverTime: ,
+  offer: ,
+  addedDate: ,
+},
+*/
+];

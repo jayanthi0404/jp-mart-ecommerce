@@ -1,0 +1,79 @@
+@media (max-width: 600px) {
+    .auth-container{
+        background-position: left;
+        min-height: 100vh;
+        width: 100%;
+        background-size: cover;
+    }
+    .auth-box{
+        width: 80%;
+        box-sizing: border-box;
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        opacity: 0.8;
+    }
+    .auth-logo{
+        position: relative;
+        text-align: center;
+        bottom: 30px;
+    }
+
+    /* header */
+    
+    .banner-content{
+        height: 300px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        text-align: center;
+    }
+    .banner-content h1{
+        font-size: 32px;
+        color: green;
+    }
+    .banner-content p{
+       display: flex;
+       justify-content: center;
+       font-size: 15px;
+       color: green;
+    }
+    .banner img{
+        height: 200px;
+        width: 100%;
+    }
+    .header-logo img{
+        width: 100px;
+        height: 75px;
+        border-radius: 20px;
+    }
+    .search-box{
+        position: relative;
+        width: 250px;
+    }
+    .header-content > div:nth-child(3){
+        display: flex;
+        gap: 20px;
+    }
+    .list{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: 15px;
+    }
+    .loginsignup span, .cart span{
+        font-size: 0;
+    }
+    .icon{
+        color: black;
+    }
+   
+} 

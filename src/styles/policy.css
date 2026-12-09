@@ -1,0 +1,407 @@
+
+/* privacy policy */
+.privacy-page {
+  min-height: 80vh;
+  padding: 45px 7%;
+  background-color: #f7faf7;
+}
+
+.privacy-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.privacy-heading h1 {
+  color: #237a45;
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.privacy-heading p {
+  color: #666;
+  font-size: 15px;
+}
+
+.privacy-content {
+  max-width: 900px;
+  margin: auto;
+  padding: 35px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+}
+
+.privacy-intro {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e5eae6;
+}
+
+.privacy-content section {
+  margin-top: 25px;
+}
+
+.privacy-content h2 {
+  color: #237a45;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.privacy-content p,
+.privacy-content li {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.privacy-content ul {
+  padding-left: 22px;
+  margin-top: 10px;
+}
+
+.privacy-content li {
+  margin-bottom: 7px;
+}
+
+.privacy-contact-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #237a45;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.privacy-contact-link:hover {
+  text-decoration: underline;
+}
+
+.privacy-note {
+  margin-top: 30px;
+  padding: 14px;
+  background-color: #f0f6f1;
+  border-left: 4px solid #237a45;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .privacy-page {
+    padding: 30px 5%;
+  }
+
+  .privacy-content {
+    padding: 22px;
+  }
+
+  .privacy-heading h1 {
+    font-size: 28px;
+  }
+
+  .privacy-content h2 {
+    font-size: 17px;
+  }
+}
+/* refund policy */
+.refund-page {
+  min-height: 80vh;
+  padding: 45px 7%;
+  background-color: #f7faf7;
+}
+
+.refund-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.refund-heading h1 {
+  color: #237a45;
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.refund-heading p {
+  color: #666;
+  font-size: 15px;
+}
+
+.refund-content {
+  max-width: 900px;
+  margin: auto;
+  padding: 35px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+}
+
+.refund-intro {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e5eae6;
+}
+
+.refund-content section {
+  margin-top: 25px;
+}
+
+.refund-content h2 {
+  color: #237a45;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.refund-content p,
+.refund-content li {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.refund-content ul,
+.refund-content ol {
+  padding-left: 22px;
+  margin-top: 10px;
+}
+
+.refund-content li {
+  margin-bottom: 7px;
+}
+
+.refund-contact-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 11px 20px;
+  background-color: #237a45;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.refund-contact-btn:hover {
+  background-color: #185e34;
+}
+
+.refund-note {
+  margin-top: 30px;
+  padding: 14px;
+  background-color: #f0f6f1;
+  border-left: 4px solid #237a45;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .refund-page {
+    padding: 30px 5%;
+  }
+
+  .refund-content {
+    padding: 22px;
+  }
+
+  .refund-heading h1 {
+    font-size: 28px;
+  }
+
+  .refund-content h2 {
+    font-size: 17px;
+  }
+}
+
+/* shipping policy */
+.shipping-page {
+  min-height: 80vh;
+  padding: 45px 7%;
+  background-color: #f7faf7;
+}
+
+.shipping-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.shipping-heading h1 {
+  color: #237a45;
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.shipping-heading p {
+  color: #666;
+  font-size: 15px;
+}
+
+.shipping-content {
+  max-width: 900px;
+  margin: auto;
+  padding: 35px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+}
+
+.shipping-intro {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e5eae6;
+}
+
+.shipping-content section {
+  margin-top: 25px;
+}
+
+.shipping-content h2 {
+  color: #237a45;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.shipping-content p {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.shipping-action {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 18px;
+  background-color: #237a45;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.shipping-action:hover {
+  background-color: #185e34;
+}
+
+.shipping-note {
+  margin-top: 30px;
+  padding: 14px;
+  background-color: #f0f6f1;
+  border-left: 4px solid #237a45;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .shipping-page {
+    padding: 30px 5%;
+  }
+
+  .shipping-content {
+    padding: 22px;
+  }
+
+  .shipping-heading h1 {
+    font-size: 28px;
+  }
+
+  .shipping-content h2 {
+    font-size: 17px;
+  }
+}
+
+
+/* terms and conditions */
+.terms-page {
+  min-height: 80vh;
+  padding: 45px 7%;
+  background-color: #f7faf7;
+}
+
+.terms-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.terms-heading h1 {
+  color: #237a45;
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.terms-heading p {
+  color: #666;
+  font-size: 15px;
+}
+
+.terms-content {
+  max-width: 900px;
+  margin: auto;
+  padding: 35px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+}
+
+.terms-intro {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e5eae6;
+}
+
+.terms-content section {
+  margin-top: 25px;
+}
+
+.terms-content h2 {
+  color: #237a45;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.terms-content p {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.terms-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #237a45;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.terms-link:hover {
+  text-decoration: underline;
+}
+
+.terms-note {
+  margin-top: 30px;
+  padding: 14px;
+  background-color: #f0f6f1;
+  border-left: 4px solid #237a45;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .terms-page {
+    padding: 30px 5%;
+  }
+
+  .terms-content {
+    padding: 22px;
+  }
+
+  .terms-heading h1 {
+    font-size: 28px;
+  }
+
+  .terms-content h2 {
+    font-size: 17px;
+  }
+}
