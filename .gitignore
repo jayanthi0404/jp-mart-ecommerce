@@ -11,7 +11,6 @@ node_modules
 dist
 dist-ssr
 *.local
-.env
 .env.local
 
 # Editor directories and files
@@ -24,3 +23,24 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*/__pycache__/
+backend/*.pyc
+
+# Local database
+backend/db.sqlite3
+
+# Environment files
+.env
+backend/.env
+
+# Temporary data export
+backend/jp_mart_data.json
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class

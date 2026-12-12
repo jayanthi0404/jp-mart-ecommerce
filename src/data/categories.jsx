@@ -64,10 +64,4 @@ export const categories = [
     slug: "bakery-breakfast",
     image: bakeryandbreakfast,
   },
-  // {
-  //   id: 10,
-  //   name: "Offers & Deals",
-  //   slug: "offers-deals",
-  //   image: offer,
-  // },
 ];

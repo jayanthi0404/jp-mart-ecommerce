@@ -20,8 +20,6 @@ import jimjam from "../assets/products/jimjam.png";
 import bourbon from "../assets/products/bourbon.png";
 import fifty50MaskaChaska from "../assets/products/fifty50MaskaChaska.png";
 import fifty50SweetandSalt from "../assets/products/fifty50SweetandSalt.png";
-// import svsGramFlour from "../assets/products/svsGramFlour.png";
-// import svsGramFlour from "../assets/products/svsGramFlour.png";
 
 export const products = [
   {
@@ -313,19 +311,4 @@ export const products = [
   offer: 1,
   addedDate: "2026-10-20",
 },
-/*
-{
-  fifty50MaskaChaska
-  id: ,
-  categoryId: ,
-  name: ,
-  image: ,
-  price: ,
-  unit: ,
-  stock: ,
-  deliverTime: ,
-  offer: ,
-  addedDate: ,
-},
-*/
 ];
