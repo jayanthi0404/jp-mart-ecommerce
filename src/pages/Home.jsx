@@ -1,10 +1,10 @@
-import React from "react";
+import React, { useState, useEffect } from "react";
 import Header from "../components/Header";
 import Categories from "../components/category/Categories";
 import ProductList from "../components/product/Productlist";
 import Footer from "../components/Footer";
 import "../index.css";
-import { products } from "../data/products";
+import { getProducts } from "../services/productServices";
 import { useSearch } from "../context/SearchContext";
 import PageTransition from "../components/PageTransition";
 import { Link } from "react-router-dom";
@@ -12,6 +12,21 @@ import HomeBrands from "../components/home-components/HomeBrands";
 
 const Home = () => {
   const { searchText } = useSearch();
+
+  const [products, setProducts] = useState([]);
+
+  useEffect(() => {
+    const fetchProducts = async () => {
+      try {
+        const data = await getProducts();
+        setProducts(data);
+      } catch (error) {
+        console.error("Error fetching products:", error);
+      }
+    };
+
+    fetchProducts();
+  }, []);
 
   const newArrivals = [...products]
     .filter((product) => product.addedDate)
@@ -28,12 +43,6 @@ const Home = () => {
       product.name.toLowerCase().includes(searchText.trim().toLowerCase()),
     );
 
-
-  const brands = [
-    ...new Set(
-      products.map((product) => product.brand).filter(Boolean)
-    ),
-  ];
   return (
     <div>
       <Header />
@@ -41,7 +50,7 @@ const Home = () => {
         <main>
           <h2 className="category-heading">Categories</h2>
           <Categories />
-          <HomeBrands/>
+          <HomeBrands products={products}/>
 
           <div className="home-newarrival">
             <div className="home-newarrivals-heading">

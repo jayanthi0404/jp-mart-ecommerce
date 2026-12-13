@@ -1,8 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { products } from "../../data/products";
 
-function HomeBrands() {
+function HomeBrands({products=[]}) {
 
   const brands = [
     ...new Set(

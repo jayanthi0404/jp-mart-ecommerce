@@ -2,13 +2,30 @@ import { useEffect, useState } from "react";
 import { useDispatch } from "react-redux";
 import { addToCart } from "../../../services/slices/cartSlices";
 import { useParams } from "react-router-dom";
-import { products } from "../../data/products";
+import { getProducts } from "../../services/productServices";
 import "../../styles/productdetails.css";
 
 function ProductDetails() {
   const { id } = useParams();
-
   const dispatch = useDispatch();
+
+  const [products, setProducts] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const fetchProducts = async () => {
+      try {
+        const data = await getProducts();
+        setProducts(data);
+      } catch (error) {
+        console.error("Error fetching products:", error);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchProducts();
+  }, []);
 
   const product = products.find((item) => item.id === Number(id));
 
@@ -31,6 +48,12 @@ function ProductDetails() {
     setIsWishlisted(exists);
   }, [username, product]);
   const [isImageZoomed, setIsImageZoomed] = useState(false);
+
+  // Loading
+  if (loading) {
+    return <h2>Loading product...</h2>;
+  }
+
   // Product not found
   if (!product) {
     return <h2>Product Not Found</h2>;
