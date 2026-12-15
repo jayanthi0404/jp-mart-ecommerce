@@ -1,15 +1,31 @@
-import React from "react";
+import React, { useState, useEffect } from "react";
 import Header from "../components/Header";
 import ProductList from "../components/product/Productlist";
-import { products } from "../data/products";
+import { getProducts } from "../services/productServices";
 import { useSearch } from "../context/SearchContext";
 import "../styles/newarrivals.css";
 import PageTransition from "../components/PageTransition";
 
 function NewArrival() {
   const { searchText } = useSearch();
+  const [products, setProducts] = useState([]);
+  const [loading, setLoading] = useState(true);
 
-  const newProducts = products
+  useEffect(() => {
+    const fetchProducts = async () => {
+      try {
+        const data = await getProducts();
+        setProducts(data);
+      } catch (error) {
+        console.error("Error fetching products:", error);
+      } finally {
+        setLoading(false);
+      }
+    };
+    fetchProducts();
+  }, []);
+
+  const newProducts = [...products]
     .filter((product) => product.addedDate)
     .sort((a, b) => new Date(b.addedDate) - new Date(a.addedDate))
     .slice(0, 30)
@@ -23,9 +39,11 @@ function NewArrival() {
       <PageTransition>
         <div className="new-arrivals-header">
           <h2>New Arrivals</h2>
-          <p>Recently added products</p>
+          <p>Explore our latest products added in the last 30 days.</p>
 
-          {newProducts.length > 0 ? (
+          {loading ? (
+            <h2>Loading new arrivals...</h2>
+          ) : newProducts.length > 0 ? (
             <ProductList products={newProducts} />
           ) : (
             <div className="no-products">
@@ -35,7 +53,7 @@ function NewArrival() {
               <p>
                 {searchText.trim()
                   ? `No new arrival products found for "${searchText}".`
-                  : "No new products were added in the last 7 days."}
+                  : "No new products were added recently."}
               </p>
             </div>
           )}
