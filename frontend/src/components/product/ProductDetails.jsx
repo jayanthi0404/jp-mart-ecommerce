@@ -1,13 +1,11 @@
 import { useEffect, useState } from "react";
-import { useDispatch } from "react-redux";
-import { addToCart } from "../../../services/slices/cartSlices";
+import { addToCartAPI } from "../../services/cartServices";
 import { useParams } from "react-router-dom";
 import { getProducts } from "../../services/productServices";
 import "../../styles/productdetails.css";
 
 function ProductDetails() {
   const { id } = useParams();
-  const dispatch = useDispatch();
 
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -101,7 +99,8 @@ function ProductDetails() {
   };
 
   // Handle add to cart
-  const handleAddToCart = (e) => {
+
+  const handleAddToCart = async (e) => {
     e.preventDefault();
     e.stopPropagation();
 
@@ -115,9 +114,14 @@ function ProductDetails() {
       return;
     }
 
-    dispatch(addToCart(product));
+    try {
+      await addToCartAPI(product.id, 1);
 
-    alert("Product added to cart");
+      alert("Product added to cart successfully!");
+    } catch (error) {
+      console.error("Add to cart error:", error.response?.data || error);
+      alert("Unable to add product to cart. Please try again.");
+    }
   };
 
   return (

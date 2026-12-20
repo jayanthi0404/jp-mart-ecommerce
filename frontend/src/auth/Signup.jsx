@@ -3,6 +3,7 @@ import { useFormik } from "formik";
 import * as Yup from "yup";
 import logo from "../assets/logo-green.png";
 import "../index.css";
+import { registerUser } from "../services/authService";
 function Signup() {
   const navigate = useNavigate();
   const formik = useFormik({
@@ -27,19 +28,29 @@ function Signup() {
         .oneOf([Yup.ref("password")], "password must match"),
     }),
 
-    onSubmit: (values) => {
-      const existingUsers = JSON.parse(localStorage.getItem("users")) || [];
-      const userExits = existingUsers.some(
-        (user) => user.username === values.username,
-      );
-      if (userExits) {
-        alert("username already exits");
-        return;
+    onSubmit: async (values) => {
+      try {
+        const { confirmpassword, ...userData } = values;
+
+        await registerUser(userData);
+
+        alert("Signup successful!");
+        navigate("/");
+      } catch (error) {
+        const errorData = error.response?.data;
+
+        if (errorData?.username) {
+          alert("Username: " + errorData.username[0]);
+        } else if (errorData?.email) {
+          alert("Email: " + errorData.email[0]);
+        } else if (errorData?.password) {
+          alert("Password: " + errorData.password[0]);
+        } else {
+          alert("Signup failed. Please try again.");
+        }
+
+        console.error("Signup error:", errorData || error);
       }
-      existingUsers.push(values);
-      localStorage.setItem("users", JSON.stringify(existingUsers));
-      alert("Signup successfull");
-      navigate("/");
     },
   });
   return (

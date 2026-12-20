@@ -1,16 +1,35 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import Header from "../components/Header";
 import ProductCard from "../components/product/ProductCard";
+import {getProducts} from '../services/productServices';
 import { useSearch } from "../context/SearchContext";
-import { products } from "../data/products";
 import PageTransition from "../components/PageTransition";
-import "../styles/brand.css"
+import "../styles/brand.css";
 
 function Brand() {
+  const [products, setProducts] = useState([]);
+  const [loading, setLoading] = useState(true);
+
   const { brandName } = useParams();
   const [searchBrand, setSearchBrand] = useState("");
   const { searchText } = useSearch();
+
+  useEffect(() => {
+    const fetchProducts = async () => {
+      try {
+        const data = await getProducts();
+        console.log("Brand",data)
+        setProducts(data);
+      } catch (error) {
+        console.error("Error fetching brand products:", error);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchProducts();
+  }, []);
 
   const brands = [
     ...new Set(
@@ -28,6 +47,11 @@ function Brand() {
         decodeURIComponent(brandName || "").toLowerCase() &&
       product.name.toLowerCase().includes(searchText.trim().toLowerCase()),
   );
+
+  if (loading) {
+    return <h2>Loading brands...</h2>;
+  }
+
   return (
     <div>
       <Header />

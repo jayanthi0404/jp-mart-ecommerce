@@ -12,7 +12,7 @@ import {
 } from "react-icons/fa";
 import { MdLogout } from "react-icons/md";
 import { useEffect } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import logo from "../assets/logo-green.png";
 // import banner from "../assets/banner/banner.png";
 import "../index.css";
@@ -27,6 +27,23 @@ const Header = () => {
   useEffect(() => {
     setSearchText("");
   }, [location.pathname]);
+
+  const navigate = useNavigate();
+
+  const handleLogout = () => {
+    // Clear LocalStorage
+    localStorage.removeItem("accessToken");
+    localStorage.removeItem("refreshToken");
+    localStorage.removeItem("loggedInUser");
+
+    // Clear SessionStorage
+    sessionStorage.removeItem("accessToken");
+    sessionStorage.removeItem("refreshToken");
+    sessionStorage.removeItem("loggedInUser");
+
+    navigate("/", { replace: true });
+  };
+
   return (
     <div className="header-container">
       <div className="header-delivery">
@@ -39,16 +56,12 @@ const Header = () => {
         </div>
         <div className="header-icons">
           <div>
-            <Link
-              className = "home header-icon" to="/home"
-            >
-              <FaHome className="icon" title="Home"/>
+            <Link className="home header-icon" to="/home">
+              <FaHome className="icon" title="Home" />
             </Link>
           </div>
           <div>
-            <Link
-              className = "wish header-icon" to="/wishlist"
-            >
+            <Link className="wish header-icon" to="/wishlist">
               <FaHeart className="icon" title="Wish List" />
             </Link>
           </div>
@@ -64,9 +77,9 @@ const Header = () => {
           </div>
 
           <div>
-            <Link className="loginsignup header-icon" to="/">
+            <button className="loginsignup header-icon" onClick={handleLogout}>
               <MdLogout className="icon" title="logout" />
-            </Link>
+            </button>
           </div>
         </div>
       </div>

@@ -1,6 +1,5 @@
 import React, {useState, useEffect} from 'react'
-import {Link, useParams } from 'react-router-dom'
-import { categories } from '../data/categories';
+import {useParams } from 'react-router-dom'
 import {getProducts} from '../services/productServices';
 import { getCategories } from '../services/categoryService';
 import ProductCard from '../components/product/ProductCard';
@@ -42,7 +41,7 @@ const CategoryPage = () => {
     return <h2>Category not found</h2>
   }
 
-  const categoryProducts = products.filter((item) => item.categoryId == category.id);
+  const categoryProducts = products.filter((item) => item.category == category.id);
 
   return (
     <div className="categorypage-container">
