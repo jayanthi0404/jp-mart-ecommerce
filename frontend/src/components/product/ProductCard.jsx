@@ -19,7 +19,9 @@ function ProductCard({ product }) {
   const [wishlistLoading, setWishlistLoading] = useState(false);
 
   const loggedInUser = JSON.parse(
-    localStorage.getItem("loggedInUser")
+    localStorage.getItem("loggedInUser") ||
+    sessionStorage.getItem("loggedInUser") ||
+    "null"
   );
 
   const username = loggedInUser?.username;
